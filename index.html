@@ -1,0 +1,62 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0" />
+  <title>Landing Demo</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="banner">
+    <div class="banner-shape shape-1"></div>
+    <div class="banner-shape shape-2"></div>
+    <div class="banner-content">
+      <span class="banner-badge">✨ New Release 2026</span>
+      <h1>Welcome to <br/><span class="gradient-text">Our Demo</span></h1>
+      <p>Khám phá những tính năng tuyệt vời mà chúng tôi mang đến cho bạn</p>
+      <button class="banner-btn" id="ctaBtn">Get Started →</button>
+      <div class="banner-stats">
+        <div><strong>10K+</strong><span>Users</span></div>
+        <div><strong>4.9★</strong><span>Rating</span></div>
+        <div><strong>99%</strong><span>Uptime</span></div>
+      </div>
+    </div>
+  </header>
+
+  <section class="features">
+    <div class="features-pin">
+      <div class="section-head">
+        <h2 class="section-title">Feature</h2>
+        <p class="section-sub">Tất cả những gì bạn cần trong một nền tảng duy nhất</p>
+      </div>
+
+      <div class="feature-progress" id="featureProgress"></div>
+      <div class="feature-list" id="featureList"></div>
+    </div>
+  </section>
+
+  <section class="cards">
+    <div class="section-head">
+      <span class="eyebrow">Choose your plan</span>
+      <h2 class="section-title">Card</h2>
+      <p class="section-sub">Linh hoạt cho mọi nhu cầu, từ cá nhân đến doanh nghiệp</p>
+    </div>
+
+    <div class="card-tabs" id="cardTabs">
+      <button class="tab active" data-tab="all">All</button>
+      <button class="tab" data-tab="popular">Popular</button>
+      <button class="tab" data-tab="pro">Pro</button>
+    </div>
+
+    <div class="card-list" id="cardList"></div>
+  </section>
+
+  <footer class="footer">
+    <p>&copy; 2026 Landing Demo. All rights reserved.</p>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/gsap.min.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.5/dist/ScrollTrigger.min.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
